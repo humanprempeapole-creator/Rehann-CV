@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="Website CV dan portofolio profesional Rehan.">
+<title>REHAN — CV & Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#090e1b;--surface:#101a2d;--surface2:#14213a;--text:#f4f6ff;--muted:#9aa8c2;--purple:#9b8cff;--cyan:#62e6d2;--line:rgba(255,255,255,.1);--max:1120px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:radial-gradient(ellipse at 82% 3%,rgba(112,104,255,.18),transparent 32%),radial-gradient(ellipse at 0% 48%,rgba(45,196,190,.08),transparent 28%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(var(--max),90%);margin:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(9,14,27,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font:800 1.3rem Manrope;letter-spacing:-1px}.logo span{color:var(--cyan)}
+.navlinks{display:flex;gap:27px;color:var(--muted);font-size:.9rem}.navlinks a{transition:.2s}.navlinks a:hover,.navlinks a.active{color:var(--cyan)}
+.menu{display:none;border:1px solid var(--line);background:var(--surface);color:white;border-radius:10px;padding:8px 12px}
+.hero{min-height:690px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px;padding:95px 0 90px}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid rgba(98,230,210,.25);border-radius:99px;color:var(--cyan);font-size:.78rem;font-weight:700;letter-spacing:1.1px}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 13px var(--cyan)}
+h1{font:800 clamp(3.2rem,7vw,6rem)/1.02 Manrope;letter-spacing:-4px;margin:24px 0 18px}h1 span{background:linear-gradient(100deg,#b4aaff,#63e8d5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:620px;color:var(--muted);font-size:1.08rem}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:12px;border:1px solid var(--line);font-weight:700;font-size:.9rem;cursor:pointer;transition:.25s}
+.btn.primary{background:linear-gradient(110deg,#a394ff,#65e4d4);color:#091321;border:0}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(99,225,211,.12)}
+.hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:.84rem}.hero-meta b{color:var(--text);display:block;font-size:1rem}
+.visual{position:relative;display:grid;place-items:center}.halo{position:absolute;width:330px;height:330px;border-radius:50%;background:linear-gradient(135deg,rgba(155,140,255,.24),rgba(98,230,210,.18));filter:blur(35px)}
+.profile-card{position:relative;width:min(350px,78vw);padding:25px;border-radius:28px;background:linear-gradient(145deg,rgba(31,47,77,.96),rgba(14,25,44,.96));border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 90px #0008;transform:rotate(2deg);transition:.4s}
+.profile-card:hover{transform:rotate(0) translateY(-7px)}.avatar{height:250px;border-radius:20px;background:radial-gradient(circle at 50% 38%,#b2a7ff55,transparent 45%),linear-gradient(145deg,#293c5c,#111b30);display:grid;place-items:center;border:1px solid var(--line);overflow:hidden}
+.avatar-mark{font:800 6rem Manrope;letter-spacing:-9px;color:#e5e8ff;text-shadow:0 10px 40px #9b8cff66}
+.avatar-hint{font-size:.72rem;color:#aebbd3;margin-top:15px;text-align:center}.profile-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:18px}.profile-bottom small{color:var(--muted)}
+.float-tag{position:absolute;right:-12px;bottom:42px;padding:12px 16px;background:#17253b;border:1px solid var(--line);border-radius:13px;font-size:.8rem;box-shadow:0 15px 40px #0006}
+section{padding:78px 0}.section-top{margin-bottom:30px}.eyebrow{color:var(--cyan);font-size:.75rem;font-weight:700;letter-spacing:1.8px}.section-title{font:800 clamp(1.9rem,4vw,2.8rem) Manrope;letter-spacing:-1.5px;margin-top:5px}.section-desc{color:var(--muted);max-width:650px;margin-top:8px}
+.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}.panel{background:linear-gradient(145deg,rgba(20,33,56,.94),rgba(13,23,40,.94));border:1px solid var(--line);border-radius:20px;padding:27px;box-shadow:0 18px 55px #0002}.panel p{color:var(--muted)}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.info small{display:block;color:var(--muted);font-size:.78rem;margin-bottom:4px}.info strong{font-size:.94rem;overflow-wrap:anywhere}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{padding:20px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}.skill-icon{font-size:1.35rem}.skill h3{font:700 .98rem Manrope;margin:8px 0 4px}.skill p{color:var(--muted);font-size:.84rem}
+.timeline{display:grid;gap:15px}.timeline-item{display:grid;grid-template-columns:160px 1fr;gap:20px}.timeline-date{color:var(--cyan);font-size:.85rem;font-weight:700}.timeline-item h3{font:700 1.04rem Manrope;margin-bottom:5px}.timeline-item p{color:var(--muted);font-size:.91rem}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.project{min-height:190px;display:flex;flex-direction:column;justify-content:space-between}.project .number{font:800 2rem Manrope;color:#a89cff}.project p{font-size:.87rem;margin-top:8px}
+.contact-box{display:flex;align-items:center;justify-content:space-between;gap:25px;background:linear-gradient(115deg,rgba(142,128,255,.17),rgba(77,216,199,.1));border:1px solid rgba(156,151,255,.22);border-radius:22px;padding:32px}.contact-box p{color:var(--muted);margin-top:5px}
+.contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.contact-links a{padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-radius:11px;font-size:.88rem}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.84rem;text-align:center}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center;padding-top:65px;gap:48px}.lead{margin:auto}.hero-actions,.hero-meta{justify-content:center}.visual{grid-row:1}.profile-card{width:280px}.avatar{height:210px}.halo{width:270px;height:270px}.float-tag{right:-5px}.grid2{grid-template-columns:1fr}.skill-grid{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:1fr 1fr}.contact-box{align-items:flex-start;flex-direction:column}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;padding:20px 5%;background:#101a2d;flex-direction:column;gap:15px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}}
+@media(max-width:520px){h1{letter-spacing:-2.8px}.skill-grid,.project-grid{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:3px}.info-grid{gap:15px}.panel{padding:22px}.hero-meta{gap:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+@media print{header,.hero-actions,.menu,.contact-links{display:none!important}body{background:white;color:#111}.panel,.skill,.contact-box{background:white;color:#111;border:1px solid #ccc;box-shadow:none}.panel p,.section-desc,.timeline-item p,.skill p,.contact-box p{color:#444}.hero{min-height:auto;padding:35px 0}.visual{display:none}section{padding:25px 0}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><nav class="container">
+<a class="logo" href="#home">REHAN<span>.</span></a>
+<div class="navlinks" id="navlinks">
+<a href="#about">Profil</a><a href="#education">Pendidikan</a><a href="#skills">Keahlian</a><a href="#projects">Proyek</a><a href="#contact">Kontak</a>
+</div><button class="menu" id="menu" aria-label="Buka navigasi">☰</button>
+</nav></header>
+<main>
+<section class="hero container" id="home">
+<div class="reveal">
+<div class="pill"><span class="pulse"></span> STUDENT • PERSONAL PORTFOLIO</div>
+<h1>Membangun<br>masa depan<br><span>bersama Rehan.</span></h1>
+<p class="lead">Halo! Saya Rehan. Selamat datang di website CV dan portofolio saya. Di sini kamu bisa mengenal profil, pendidikan, keterampilan, pengalaman, serta karya yang sedang saya kembangkan.</p>
+<div class="hero-actions"><a class="btn primary" href="#contact">✉ Hubungi Saya</a><button class="btn" onclick="window.print()">↓ Simpan CV / PDF</button></div>
+<div class="hero-meta"><div><b>01</b> Profil pribadi</div><div><b>02</b> Pendidikan</div><div><b>03</b> Portofolio</div></div>
+</div>
+<div class="visual reveal"><div class="halo"></div><div class="profile-card"><div class="avatar"><div class="avatar-mark">R.</div></div><div class="avatar-hint">AREA FOTO PROFIL REHAN</div><div class="profile-bottom"><div><strong>REHAN</strong><br><small>Student • Learner • Creator</small></div><span style="color:var(--cyan);font-size:1.5rem">✦</span></div></div><div class="float-tag">✦ Terus belajar & berkembang</div></div>
+</section>
+
+<section class="container" id="about">
+<div class="section-top reveal"><div class="eyebrow">01 / INTRODUCTION</div><h2 class="section-title">Kenalan lebih dekat.</h2><p class="section-desc">Profil singkat untuk memperkenalkan diri secara profesional.</p></div>
+<div class="grid2">
+<article class="panel reveal"><h3 style="font:700 1.15rem Manrope;margin-bottom:12px">Tentang Saya</h3><p>Saya Rehan, seorang pelajar yang memiliki semangat untuk terus belajar, mengembangkan kemampuan, dan mencoba hal-hal baru. Saya tertarik untuk mendapatkan pengalaman, meningkatkan keterampilan, serta menghasilkan karya yang bermanfaat. Saya percaya sikap disiplin, tanggung jawab, dan kemauan berkembang merupakan bekal penting untuk masa depan.</p></article>
+<article class="panel reveal"><div class="info-grid">
+<div class="info"><small>Nama lengkap</small><strong>Rehan [Nama Lengkap]</strong></div>
+<div class="info"><small>Domisili</small><strong>[Kota / Kabupaten]</strong></div>
+<div class="info"><small>Email</small><strong>[Email aktif]</strong></div>
+<div class="info"><small>Nomor HP</small><strong>[Nomor WhatsApp]</strong></div>
+<div class="info"><small>Status</small><strong>Pelajar</strong></div>
+<div class="info"><small>Bidang minat</small><strong>[Bidang keahlian]</strong></div>
+</div></article>
+</div>
+</section>
+
+<section class="container" id="education">
+<div class="section-top reveal"><div class="eyebrow">02 / EDUCATION</div><h2 class="section-title">Pendidikan saya.</h2><p class="section-desc">Riwayat pendidikan dan jurusan. Lengkapi dengan nama sekolah resmi agar CV siap digunakan.</p></div>
+<div class="timeline">
+<article class="panel timeline-item reveal"><div class="timeline-date">[Tahun masuk – sekarang]</div><div><h3>[NAMA LENGKAP SEKOLAH]</h3><p><b style="color:var(--text)">Jurusan:</b> [Nama jurusan / program keahlian]<br><b style="color:var(--text)">Kelas:</b> [Kelas saat ini]<br><b style="color:var(--text)">Alamat:</b> [Alamat sekolah]</p></div></article>
+<article class="panel timeline-item reveal"><div class="timeline-date">[Tahun masuk – lulus]</div><div><h3>[NAMA SMP / SEKOLAH SEBELUMNYA]</h3><p>[Kota atau kabupaten] • [Tahun kelulusan]</p></div></article>
+</div>
+</section>
+
+<section class="container" id="skills">
+<div class="section-top reveal"><div class="eyebrow">03 / SKILLS</div><h2 class="section-title">Kemampuan & keahlian.</h2><p class="section-desc">Daftar ini bisa disesuaikan dengan kemampuan yang benar-benar kamu kuasai.</p></div>
+<div class="skill-grid">
+<article class="skill reveal"><div class="skill-icon">💬</div><h3>Komunikasi</h3><p>Menyampaikan ide dan berinteraksi dengan baik.</p></article>
+<article class="skill reveal"><div class="skill-icon">🤝</div><h3>Kerja Tim</h3><p>Berkolaborasi dan menghargai pendapat orang lain.</p></article>
+<article class="skill reveal"><div class="skill-icon">⏱️</div><h3>Manajemen Waktu</h3><p>Mengatur prioritas dan menyelesaikan tugas.</p></article>
+<article class="skill reveal"><div class="skill-icon">💡</div><h3>Problem Solving</h3><p>Mencari solusi dengan berpikir terstruktur.</p></article>
+<article class="skill reveal"><div class="skill-icon">🖥️</div><h3>Teknologi</h3><p>[Aplikasi, software, atau teknologi yang dikuasai].</p></article>
+<article class="skill reveal"><div class="skill-icon">🚀</div><h3>Adaptasi & Belajar</h3><p>Terbuka pada tantangan dan pengetahuan baru.</p></article>
+</div>
+</section>
+
+<section class="container" id="projects">
+<div class="section-top reveal"><div class="eyebrow">04 / EXPERIENCE & WORK</div><h2 class="section-title">Proyek & pengalaman.</h2><p class="section-desc">Tampilkan hasil karya, tugas sekolah, organisasi, sertifikat, atau pengalaman praktik.</p></div>
+<div class="project-grid">
+<article class="panel project reveal"><div><div class="number">01</div><h3>Proyek Sekolah</h3><p>[Ceritakan proyek atau tugas terbaik yang pernah dibuat.]</p></div><small style="color:var(--cyan)">PROJECT</small></article>
+<article class="panel project reveal"><div><div class="number">02</div><h3>Organisasi & Kegiatan</h3><p>[Tuliskan organisasi, kepanitiaan, atau kegiatan yang diikuti.]</p></div><small style="color:var(--cyan)">ACTIVITY</small></article>
+<article class="panel project reveal"><div><div class="number">03</div><h3>Sertifikat & Prestasi</h3><p>[Tambahkan sertifikat pelatihan, penghargaan, atau pencapaian.]</p></div><small style="color:var(--cyan)">ACHIEVEMENT</small></article>
+</div>
+</section>
+
+<section class="container" id="contact">
+<div class="contact-box reveal"><div><div class="eyebrow">05 / CONTACT</div><h2 class="section-title">Punya kesempatan menarik?</h2><p>Saya terbuka untuk belajar, berkolaborasi, dan mendapatkan pengalaman baru. Silakan hubungi saya melalui kontak berikut.</p><div class="contact-links"><a href="mailto:emailkamu@example.com">✉ Email</a><a href="https://wa.me/62" target="_blank" rel="noreferrer">☏ WhatsApp</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">in LinkedIn</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">◎ Instagram</a></div></div></div>
+</section>
+</main>
+<footer><div class="container">© <span id="year"></span> REHAN CV & PORTFOLIO · Crafted with purpose.</div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+const sections=[...document.querySelectorAll('main section[id]')],navItems=[...links.querySelectorAll('a')];
+window.addEventListener('scroll',()=>{let current='home';sections.forEach(s=>{if(window.scrollY>=s.offsetTop-150)current=s.id});navItems.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current))},{passive:true});
+</script>
+</body>
+</html>
